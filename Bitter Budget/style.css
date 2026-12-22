@@ -1,0 +1,143 @@
+
+/* Basic page styling */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fcfdfe;
+    color: white;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+/* Main heading */
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+h1 {
+    color: #4ade80;
+    font-size: 40px;
+}
+
+/* Budget cards */
+
+section {
+    background-color: #434547;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+}
+
+/* Input box */
+
+input {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: none;
+    font-size: 18px;
+}
+
+/* Button */
+
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: #4ade80;
+    color: #101827;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #22c55e;
+}
+
+/* Results */
+
+#results p {
+    padding: 10px;
+    border-bottom: 1px solid #334155;
+}
+
+/* Financial advice */
+
+#advice {
+    line-height: 1.7;
+    color: #d1d5db;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    color: #94a3b8;
+    margin-top: 40px;
+}
+
+/* Budget editor */
+
+.category-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr auto;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.category-row input {
+    margin: 0;
+    min-width: 0;
+}
+
+.category-row button {
+    background-color: #ef4444;
+    color: white;
+    width: auto;
+    padding: 12px;
+}
+
+.settings-card button {
+    margin-top: 12px;
+}
+
+#add-category-button {
+    background-color: #3b82f6;
+    color: white;
+}
+
+#save-budget-button {
+    background-color: #4ade80;
+    color: #101827;
+}
+
+#settings-message {
+    color: #4ade80;
+}
+
+#total-percentage {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 500px) {
+    .category-row {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .category-row button {
+        grid-column: span 2;
+    }
+}
